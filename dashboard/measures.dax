@@ -1,0 +1,85 @@
+// ============================================================
+// Librería de medidas DAX — versión simple
+// Solo 3 tablas en el modelo: fact_csat, fact_self_audit, dim_agent.
+// Todo el etiquetado (period, tenure_order, agent_group,
+// self_perception_gap) ya viene calculado desde SQL — aquí solo
+// hay medidas de agregación (sumar/promediar), nada de columnas
+// calculadas.
+//
+// Crear una tabla vacía llamada "_Measures" (Modeling > New Table >
+// _Measures = {BLANK()}, luego ocultar su columna) y pegar cada
+// medida ahí como "New Measure".
+// ============================================================
+
+// ---------- Sobre fact_csat ----------
+
+Total Surveys = COUNTROWS(fact_csat)
+
+CSAT Rate = AVERAGE(fact_csat[csat_count])
+DSAT Rate = 1 - [CSAT Rate]
+
+Clarity Rate = AVERAGE(fact_csat[clarity])
+Ability Solve Rate = AVERAGE(fact_csat[ability_solve])
+Empathy Rate = AVERAGE(fact_csat[empathy])
+Sat Time Rate = AVERAGE(fact_csat[sat_time])
+
+// ---------- Pre vs Post (usa la columna de texto "period") ----------
+
+CSAT Rate Pre =
+CALCULATE([CSAT Rate], fact_csat[period] = "Pre")
+
+CSAT Rate Post =
+CALCULATE([CSAT Rate], fact_csat[period] = "Post")
+
+CSAT Change (pp) =
+([CSAT Rate Post] - [CSAT Rate Pre]) * 100
+
+CSAT Change Label =
+VAR chg = [CSAT Change (pp)]
+RETURN IF(chg >= 0, "+" & FORMAT(chg, "0.0") & " pp", FORMAT(chg, "0.0") & " pp")
+
+// ---------- Sobre fact_self_audit ----------
+
+Self Audits Count = COUNTROWS(fact_self_audit)
+
+Self CSAT Rate = AVERAGE(fact_self_audit[self_csat])
+Real CSAT Rate (Audited) = AVERAGE(fact_self_audit[csat_count])
+
+Perception Gap (pp) =
+([Self CSAT Rate] - [Real CSAT Rate (Audited)]) * 100
+
+Accuracy Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_self_audit), fact_self_audit[self_perception_gap] = "Accurate"),
+    [Self Audits Count]
+)
+
+Overestimation Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_self_audit), fact_self_audit[self_perception_gap] = "Overestimated"),
+    [Self Audits Count]
+)
+
+Underestimation Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_self_audit), fact_self_audit[self_perception_gap] = "Underestimated"),
+    [Self Audits Count]
+)
+
+Self Professionalism Rate = AVERAGE(fact_self_audit[professionalism])
+Self Clarity Rate = AVERAGE(fact_self_audit[clarity])
+Self Empathy Rate = AVERAGE(fact_self_audit[empathy])
+Self Value Guest Time Rate = AVERAGE(fact_self_audit[value_guest_time])
+Self Ability Solve Rate = AVERAGE(fact_self_audit[ability_solve])
+
+// ---------- Notas ----------
+// Todas las medidas *Rate* → formato Percentage, 1 decimal.
+// *Rate Pre / Post / (pp)* → formato Decimal Number, 1 decimal (NO Percentage,
+// ya vienen multiplicadas por 100 — ver la explicación que ya tienes de esto).
+//
+// Para el DSAT por tema (antes "Topic DSAT Rate" en la versión compleja): ya no
+// hace falta una medida especial. [DSAT Rate] funciona directo sobre
+// fact_csat[topic_1]/[topic_2] a cualquier nivel — porque es un AVERAGE, no una
+// suma de porcentajes ya calculados. Esa es la razón real de todo este cambio:
+// una medida que promedia filas crudas es correcta a cualquier nivel de
+// detalle; una columna con un porcentaje ya calculado no lo es.

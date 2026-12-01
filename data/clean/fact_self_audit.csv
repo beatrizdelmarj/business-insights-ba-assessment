@@ -1,0 +1,118 @@
+audit_date,audit_month,agent_name,professionalism,clarity,empathy,value_guest_time,ability_solve,opportunities,further_support,csat_count,self_csat,self_perception_gap
+2024-03-30,2024-03-01,Agent_1,1,1,0,1,1,Empathy,Empathy,1,1,Accurate
+2024-03-30,2024-03-01,Agent_2,1,1,1,1,1,Resource Utilization,Customer Satisfaction,1,1,Accurate
+2024-03-29,2024-03-01,Agent_3,1,0,0,0,1,Effective Communication,Customer Satisfaction,0,1,Overestimated
+2024-03-28,2024-03-01,Agent_4,1,1,1,1,0,Professionalism,De-Escalation,0,0,Accurate
+2024-04-05,2024-04-01,Agent_5,1,1,1,1,1,Effective Communication,Customer Satisfaction,1,1,Accurate
+2024-04-02,2024-04-01,Agent_6,1,1,0,1,1,Empathy,KB Articles - How to locate,1,0,Underestimated
+2024-04-03,2024-04-01,Agent_7,1,1,1,1,0,Resolution,Customer Satisfaction,1,1,Accurate
+2024-04-03,2024-04-01,Agent_2,1,1,1,1,1,Resource Utilization,Customer Satisfaction,1,1,Accurate
+2024-04-04,2024-04-01,Agent_5,1,1,1,1,1,Effective Communication,Customer Satisfaction,0,1,Overestimated
+2024-04-06,2024-04-01,Agent_8,1,1,1,1,0,Effective Communication,"System Navigation (LPS, IMB, GXP, Etc)",1,1,Accurate
+2024-04-04,2024-04-01,Agent_9,1,1,1,1,1,Effective Communication,Customer Satisfaction,1,0,Underestimated
+2024-04-04,2024-04-01,Agent_10,1,1,1,1,1,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-04-02,2024-04-01,Agent_11,1,1,1,1,1,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-04-01,2024-04-01,Agent_12,1,1,0,1,1,Empathy,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-04-04,2024-04-01,Agent_13,1,1,1,1,1,Empathy,Empathy,1,1,Accurate
+2024-03-29,2024-03-01,Agent_14,1,1,1,1,1,Empathy,Customer Satisfaction,1,1,Accurate
+2024-04-08,2024-04-01,Agent_10,1,1,1,1,1,Empathy,Customer Satisfaction,1,1,Accurate
+2024-04-10,2024-04-01,Agent_15,1,1,1,1,1,Efficiency,Customer Satisfaction,1,1,Accurate
+2024-04-09,2024-04-01,Agent_16,1,1,1,1,1,Effective Communication,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-04-09,2024-04-01,Agent_3,1,1,1,1,1,Resolution,Customer Satisfaction,1,1,Accurate
+2024-04-11,2024-04-01,Agent_8,1,0,0,1,0,Effective Communication,"System Navigation (LPS, IMB, GXP, Etc)",0,1,Overestimated
+2024-03-08,2024-03-01,Agent_17,1,1,1,1,1,"Compliance (verification, sensitive issue escalations, legal, etc)",Empathy,0,1,Overestimated
+2024-04-07,2024-04-01,Agent_9,1,1,1,1,1,Knowledge,Empathy,0,1,Overestimated
+2024-04-08,2024-04-01,Agent_12,1,1,1,0,0,Effective Communication,De-Escalation,0,1,Overestimated
+2024-04-04,2024-04-01,Agent_18,0,0,0,0,1,Knowledge,Empathy,0,0,Accurate
+2024-04-19,2024-04-01,Agent_19,1,1,1,1,0,Resolution,Customer Satisfaction,0,0,Accurate
+2024-04-19,2024-04-01,Agent_7,0,0,0,0,0,Resolution,KB Articles - How to locate,1,0,Underestimated
+2024-04-15,2024-04-01,Agent_7,0,0,1,0,0,Resolution,Quality,0,1,Overestimated
+2024-04-25,2024-04-01,Agent_20,1,1,1,1,0,Knowledge,KB Articles - How to locate,0,1,Overestimated
+2024-04-27,2024-04-01,Agent_19,1,1,0,1,1,Effective Communication,Customer Satisfaction,0,0,Accurate
+2024-04-24,2024-04-01,Agent_7,1,1,0,0,0,Resource Utilization,Soft Skills,0,0,Accurate
+2024-04-24,2024-04-01,Agent_7,1,1,1,1,1,Resolution,Customer Satisfaction,0,0,Accurate
+2024-04-26,2024-04-01,Agent_21,1,1,1,1,1,Resource Utilization,KB Articles - How to locate,0,1,Overestimated
+2024-04-25,2024-04-01,Agent_21,1,1,1,1,1,Empathy,Quality,1,1,Accurate
+2024-04-24,2024-04-01,Agent_21,1,1,1,1,1,Resolution,Quality,1,1,Accurate
+2024-04-23,2024-04-01,Agent_22,1,1,1,1,0,Empathy,Empathy,0,1,Overestimated
+2024-04-29,2024-04-01,Agent_7,1,1,1,0,0,Resolution,Customer Satisfaction,0,0,Accurate
+2024-04-24,2024-04-01,Agent_12,1,1,1,1,1,Empathy,Customer Satisfaction,0,1,Overestimated
+2024-05-01,2024-05-01,Agent_23,1,1,1,1,1,Efficiency,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-05-01,2024-05-01,Agent_23,1,1,1,1,1,Efficiency,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-04-30,2024-04-01,Agent_23,1,1,1,1,1,Empathy,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-05-02,2024-05-01,Agent_24,1,1,0,1,1,Empathy,KB Articles - How to locate,0,1,Overestimated
+2024-05-03,2024-05-01,Agent_24,1,1,1,1,0,Resolution,De-Escalation,1,0,Underestimated
+2024-04-30,2024-04-01,Agent_17,1,1,1,1,1,Effective Communication,De-Escalation,0,1,Overestimated
+2024-04-28,2024-04-01,Agent_25,1,1,0,1,0,Empathy,Empathy,1,1,Accurate
+2024-04-30,2024-04-01,Agent_16,1,1,1,1,0,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-05-04,2024-05-01,Agent_16,1,1,1,1,0,Effective Communication,Soft Skills,0,1,Overestimated
+2024-05-12,2024-05-01,Agent_26,1,1,1,1,1,Empathy,Empathy,0,1,Overestimated
+2024-05-06,2024-05-01,Agent_7,1,1,1,1,1,Knowledge,Customer Satisfaction,0,1,Overestimated
+2024-05-09,2024-05-01,Agent_7,1,0,0,1,0,Resolution,De-Escalation,0,0,Accurate
+2024-05-09,2024-05-01,Agent_1,1,1,1,1,1,Efficiency,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-05-11,2024-05-01,Agent_1,1,1,0,1,1,Empathy,Empathy,1,1,Accurate
+2024-05-06,2024-05-01,Agent_15,1,1,0,1,0,Empathy,Customer Satisfaction,1,1,Accurate
+2024-05-09,2024-05-01,Agent_13,1,1,0,1,0,Empathy,Empathy,1,1,Accurate
+2024-05-15,2024-05-01,Agent_17,1,1,1,1,1,Resolution,De-Escalation,1,1,Accurate
+2024-05-13,2024-05-01,Agent_16,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-05-15,2024-05-01,Agent_27,1,1,1,0,1,Empathy,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-05-16,2024-05-01,Agent_7,1,1,1,1,1,Empathy,Soft Skills,0,1,Overestimated
+2024-05-17,2024-05-01,Agent_7,1,1,0,1,1,Empathy,Soft Skills,0,1,Overestimated
+2024-05-16,2024-05-01,Agent_10,1,1,1,1,1,Efficiency,Customer Satisfaction,1,1,Accurate
+2024-05-13,2024-05-01,Agent_1,1,1,1,1,1,Efficiency,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-05-17,2024-05-01,Agent_17,1,1,1,1,1,Effective Communication,De-Escalation,0,1,Overestimated
+2024-05-16,2024-05-01,Agent_12,1,1,1,1,1,Empathy,Customer Satisfaction,0,0,Accurate
+2024-05-18,2024-05-01,Agent_12,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-05-23,2024-05-01,Agent_7,1,0,1,1,0,Effective Communication,Soft Skills,1,1,Accurate
+2024-05-23,2024-05-01,Agent_28,1,1,1,1,1,Resolution,De-Escalation,0,1,Overestimated
+2024-05-29,2024-05-01,Agent_21,1,1,1,1,1,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-05-20,2024-05-01,Agent_17,1,1,1,1,1,Empathy,Empathy,0,1,Overestimated
+2024-05-26,2024-05-01,Agent_2,1,1,1,1,1,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-05-27,2024-05-01,Agent_29,1,1,1,1,1,Resource Utilization,KB Articles - How to locate,0,1,Overestimated
+2024-05-31,2024-05-01,Agent_19,1,1,1,1,1,Professionalism,Quality,0,0,Accurate
+2024-05-30,2024-05-01,Agent_7,1,1,1,1,1,Knowledge,Customer Satisfaction,0,1,Overestimated
+2024-05-30,2024-05-01,Agent_7,0,0,0,0,0,Empathy,Soft Skills,0,0,Accurate
+2024-06-07,2024-06-01,Agent_7,1,0,0,0,0,Knowledge,Soft Skills,0,1,Overestimated
+2024-06-14,2024-06-01,Agent_30,1,1,1,1,1,Resource Utilization,Customer Satisfaction,0,1,Overestimated
+2024-06-15,2024-06-01,Agent_19,1,1,1,1,1,Effective Communication,Customer Satisfaction,0,1,Overestimated
+2024-06-14,2024-06-01,Agent_19,1,1,1,1,1,Effective Communication,Customer Satisfaction,1,1,Accurate
+2024-06-13,2024-06-01,Agent_7,1,1,0,0,0,Empathy,Soft Skills,0,0,Accurate
+2024-06-10,2024-06-01,Agent_29,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-06-15,2024-06-01,Agent_29,1,1,1,1,1,Effective Communication,Quality,0,1,Overestimated
+2024-06-13,2024-06-01,Agent_28,1,1,1,1,1,Resolution,De-Escalation,0,1,Overestimated
+2024-06-16,2024-06-01,Agent_2,1,1,1,1,1,Effective Communication,Soft Skills,0,1,Overestimated
+2024-06-21,2024-06-01,Agent_29,1,1,1,1,1,Effective Communication,Customer Satisfaction,0,1,Overestimated
+2024-06-19,2024-06-01,Agent_19,1,1,1,1,1,Resolution,Customer Satisfaction,1,1,Accurate
+2024-06-19,2024-06-01,Agent_19,1,1,1,1,1,Resolution,Customer Satisfaction,1,1,Accurate
+2024-06-24,2024-06-01,Agent_7,1,1,1,1,1,Resource Utilization,"System Navigation (LPS, IMB, GXP, Etc)",0,1,Overestimated
+2024-06-27,2024-06-01,Agent_22,1,1,1,1,1,Resolution,De-Escalation,0,1,Overestimated
+2024-06-28,2024-06-01,Agent_29,1,1,1,1,1,Empathy,Empathy,0,1,Overestimated
+2024-06-29,2024-06-01,Agent_29,1,1,1,1,1,Resolution,Customer Satisfaction,0,1,Overestimated
+2024-06-29,2024-06-01,Agent_2,1,1,1,1,1,Effective Communication,Soft Skills,1,1,Accurate
+2024-07-05,2024-07-01,Agent_29,1,1,1,1,1,Resolution,Customer Satisfaction,1,1,Accurate
+2024-07-05,2024-07-01,Agent_19,1,1,1,1,1,Effective Communication,Customer Satisfaction,1,1,Accurate
+2024-07-02,2024-07-01,Agent_7,1,1,0,1,1,Resource Utilization,Soft Skills,1,1,Accurate
+2024-07-03,2024-07-01,Agent_28,1,1,1,1,1,Empathy,Empathy,0,1,Overestimated
+2024-07-10,2024-07-01,Agent_17,1,1,1,1,1,Empathy,Empathy,0,1,Overestimated
+2024-07-10,2024-07-01,Agent_5,1,1,1,1,1,Resource Utilization,Customer Satisfaction,0,1,Overestimated
+2024-07-08,2024-07-01,Agent_2,0,1,1,0,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-07-08,2024-07-01,Agent_31,1,1,1,1,1,Knowledge,Customer Satisfaction,1,1,Accurate
+2024-07-10,2024-07-01,Agent_19,1,1,1,1,1,Professionalism,Customer Satisfaction,1,1,Accurate
+2024-07-09,2024-07-01,Agent_5,1,1,1,1,1,Efficiency,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-07-14,2024-07-01,Agent_29,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-07-15,2024-07-01,Agent_10,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-07-14,2024-07-01,Agent_5,1,1,1,1,1,Resolution,Quality,0,1,Overestimated
+2024-07-18,2024-07-01,Agent_8,1,1,1,1,1,Resolution,"System Navigation (LPS, IMB, GXP, Etc)",0,1,Overestimated
+2024-07-19,2024-07-01,Agent_17,1,1,1,1,1,Effective Communication,Empathy,0,1,Overestimated
+2024-07-24,2024-07-01,Agent_7,1,1,1,1,1,Resource Utilization,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-07-22,2024-07-01,Agent_16,1,1,1,1,0,Effective Communication,De-Escalation,0,1,Overestimated
+2024-07-27,2024-07-01,Agent_5,1,1,1,1,1,Professionalism,"Call Efficiencies (handle time, hold times and After call work)",0,1,Overestimated
+2024-07-29,2024-07-01,Agent_7,1,1,1,1,0,Effective Communication,De-Escalation,0,1,Overestimated
+2024-08-10,2024-08-01,Agent_7,1,1,1,1,1,Empathy,Soft Skills,0,1,Overestimated
+2024-08-17,2024-08-01,Agent_7,1,1,1,1,1,Efficiency,Customer Satisfaction,0,1,Overestimated
+2024-08-27,2024-08-01,Agent_29,1,1,1,1,1,Resolution,De-Escalation,0,1,Overestimated
+2024-08-30,2024-08-01,Agent_29,1,1,1,1,1,Resolution,Quality,1,1,Accurate
+2024-09-06,2024-09-01,Agent_32,1,1,0,1,1,Resolution,Soft Skills,1,1,Accurate
+2024-09-01,2024-09-01,Agent_33,1,1,0,0,0,Effective Communication,Empathy,0,0,Accurate
+2024-09-02,2024-09-01,Agent_34,1,1,0,0,0,Empathy,Empathy,1,1,Accurate
+2024-09-01,2024-09-01,Agent_35,1,1,1,1,1,Knowledge,KB Articles - How to locate,1,1,Accurate
